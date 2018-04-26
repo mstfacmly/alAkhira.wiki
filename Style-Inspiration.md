@@ -14,6 +14,7 @@ RPGs:
 
 Comics/Books:
 - Sandman
+- [Kill Six Billion Demons](http://killsixbilliondemons.com)
 - Hellblazer
 
 Movies:
@@ -34,7 +35,6 @@ Photography:
 - [Surrealist Ball](http://www.oldpicsarchive.com/surrealist-ball-1972-rothschild-illuminati-party-20-pics/)
 
 Art:
-- [Kill Six Billion Demons](http://killsixbilliondemons.com)
 - [The Somnambulist](http://apalkin.deviantart.com/art/somnambulist-491178182 "The Somnambulist")
 - [Archillect](http://archillect.com/"")
 - [Laudate Solis](http://www.tettix.net/lordran/lordran.html "Dark Souls")

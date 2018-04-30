@@ -77,3 +77,7 @@ Related to previous link: [Overgrowth Alpha 132 changes - Wolfire Games](https:/
 [Zora's hair (Campo Santo blog)](http://blog.camposanto.com/post/171638832704/zora-is-one-of-the-two-main-characters-in-our)
 
 [Godot Chain tutorial (2D)](https://steemit.com/utopian-io/@sp33dy/tutorial-godot-engine-v3-gdscript-verlet-chain-v0-01)
+
+Godot checkpoint systems
+* [Checkpoint with signals](https://godotengine.org/qa/26091/checkpoint-with-signals)
+* [Area2D](https://godotengine.org/qa/13266/player-restart-halfway-through-game-after-hitting-enemies)

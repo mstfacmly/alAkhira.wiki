@@ -49,3 +49,5 @@
 [About Aokigahara ("suicide forest")](https://twitter.com/flavordays/status/948055070695763969?s=09) -- Twitter thread
 
 [Ancient trees](https://anewkindofhuman.com/ancient-trees-woman-spent-14-years-photographing-worlds-oldest-trees-2/)
+
+[African architecture](https://characterfromthebook.tumblr.com/post/173932923818/some-really-beautiful-african-architecture-because)

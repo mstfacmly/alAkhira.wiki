@@ -1,3 +1,5 @@
+[Game Accessibility Guidelines](http://gameaccessibilityguidelines.com/)
+
 [Level design for melee combat systems](http://gamasutra.com/blogs/BartVossen/20150324/239562/Level_design_for_melee_combat_systems.php)
 
 [Aztez blog: A combat accessibility fork](http://aztez.com/blog/2012/12/13/a-combat-accessibility-fork/)

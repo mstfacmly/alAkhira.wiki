@@ -45,6 +45,7 @@ Art:
 - [National Geographic Found - Waterfall roaring out of Auyan Tepuis] (http://natgeofound.tumblr.com/post/80099964064/roaring-out-of-auyan-tepuis-wall-a-waterfall)
 - [Archillect (street view)](https://twitter.com/archillect/status/751803105013035008/photo/1)
 - [Babel (CG Society)](http://www.cgsociety.org/news/article/2727/babel-making-of-by-mike-luard)
+- [Simon Satlenhag](http://www.simonstalenhag.se/)
 
 Architecture:
 - [La ville tour des sables](http://www.oxoarch.com/front/project/la-tour-des-sables)

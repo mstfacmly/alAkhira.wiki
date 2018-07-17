@@ -45,3 +45,5 @@
 [3 Techniques to Apply to your Creature Designs, with Brynn Metheney](http://www.cgsociety.org/news/article/2819/3-techniques-to-apply-to-your-creature-designs-with-brynn-metheney)
 
 [Parkour Course Design Guidelines](http://wiki.parkourvisions.org/build/parks-design)
+
+[Timed Text Style Guide (Netflix/Accessibility)](https://partnerhelp.netflixstudios.com/hc/en-us/articles/215758617-Timed-Text-Style-Guide-General-Requirements)

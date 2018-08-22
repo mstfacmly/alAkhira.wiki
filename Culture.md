@@ -51,3 +51,5 @@
 [Ancient trees](https://anewkindofhuman.com/ancient-trees-woman-spent-14-years-photographing-worlds-oldest-trees-2/)
 
 [African architecture](https://characterfromthebook.tumblr.com/post/173932923818/some-really-beautiful-african-architecture-because)
+
+[A thread on Black Hair for non-Black artists](https://twitter.com/Iron_Spike/status/1030981843208818688?s=09)

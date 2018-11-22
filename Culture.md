@@ -1,5 +1,7 @@
 [Persian Archery and Swordsmanship: Historical Martial Arts of Iran](http://www.moshtaghkhorasani.com/books/persian-archery-and-swordsmanship/)
 
+[Islam and Martial Arts: China’s Hui Muslim Tradition](https://themuslimvibe.com/western-muslim-culture/islam-and-martial-arts-chinas-hui-muslim-tradition)
+
 [Maya Civilisation](http://www.ancient.eu/Maya_Civilization/) Useful knowledge for the forest.
 
 [The Perks And Pitfalls of Being a Famous Tree](http://www.atlasobscura.com/articles/the-perks-and-pitfalls-of-being-a-famous-tree) Features pictures of old trees

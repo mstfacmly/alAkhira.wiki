@@ -2,6 +2,8 @@
 
 [Islam and Martial Arts: China’s Hui Muslim Tradition](https://themuslimvibe.com/western-muslim-culture/islam-and-martial-arts-chinas-hui-muslim-tradition)
 
+[1001 Years Of Missing Islamic Martial Arts](https://sunnahmuakada.wordpress.com/2014/06/12/1001-years-of-missing-islamic-martial-arts/)
+
 [Maya Civilisation](http://www.ancient.eu/Maya_Civilization/) Useful knowledge for the forest.
 
 [The Perks And Pitfalls of Being a Famous Tree](http://www.atlasobscura.com/articles/the-perks-and-pitfalls-of-being-a-famous-tree) Features pictures of old trees

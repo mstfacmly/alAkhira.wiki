@@ -6,6 +6,8 @@
 
 [Maya Civilisation](http://www.ancient.eu/Maya_Civilization/) Useful knowledge for the forest.
 
+[Inca Knot Writings](https://www.newscientist.com/article/mg23931972-600-we-thought-the-incas-couldnt-write-these-knots-change-everything/)
+
 [The Perks And Pitfalls of Being a Famous Tree](http://www.atlasobscura.com/articles/the-perks-and-pitfalls-of-being-a-famous-tree) Features pictures of old trees
 
 [Arabian Myths (Wikipedia)](https://en.wikipedia.org/wiki/Arabian_mythology)

@@ -27,3 +27,5 @@
 [Grass and foliage for Godot](https://github.com/marcosbitetti/grass_plugin_4_godot)
 
 [Dark Blender](http://blenderartists.org/forum/showthread.php?383624-Dark-Blender-%28Official-Thread%29-optimized-for-sculpting-and-game-asset-creation) Optimized for sculpting and game asset creation.
+
+[Godot Procedural Mesh](https://github.com/BastiaanOlij/gdprocmesh)

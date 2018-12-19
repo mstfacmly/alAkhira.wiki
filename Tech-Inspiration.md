@@ -1,3 +1,5 @@
+[(Godot 3.1) New method for Inputs](https://www.youtube.com/watch?v=tKd7rEfwpIo) - Important for update on version 3.1
+
 [Journey's Sand shader](http://www.thatgamecompany.com/forum/viewtopic.php?p=11191#p11191)
 
 [Advances in real-time rendering courses](http://advances.realtimerendering.com/s2012/index.html "Advances in Real-Time Rendering Courses"): Dynamic Sand Simulation and Rendering in Journey. Do feel free to look around the site, as there's a lot of useful information with regards to rendering.

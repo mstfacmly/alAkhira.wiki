@@ -2,6 +2,8 @@
 
 [Godot Tutorial series](https://www.youtube.com/playlist?list=PLhqJJNjsQ7KF0o0ke_CA2QlqK8BxQNSFS)
 
+[Doing Thumbstick Dead Zones Right (joystick input)](http://www.gamasutra.com/blogs/JoshSutphin/20130416/190541/Doing_Thumbstick_Dead_Zones_Right.php)
+
 [Journey's Sand shader](http://www.thatgamecompany.com/forum/viewtopic.php?p=11191#p11191)
 
 [Advances in real-time rendering courses](http://advances.realtimerendering.com/s2012/index.html "Advances in Real-Time Rendering Courses"): Dynamic Sand Simulation and Rendering in Journey. Do feel free to look around the site, as there's a lot of useful information with regards to rendering.

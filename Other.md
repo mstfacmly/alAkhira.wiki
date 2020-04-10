@@ -31,3 +31,5 @@
 [Is Your Code Ready to Prevent the Nedelin Catastrophe?](http://www.gamasutra.com/blogs/BartlomiejWaszak/20170719/301973/Is_Your_Code_Ready_to_Prevent_the_Nedelin_Catastrophe.php)
 
 [What is "Marketing First" game development?](https://www.patreon.com/posts/what-is-first-14327057)
+
+[Siphonophore (twitter thread)](https://twitter.com/RebeccaRHelm/status/1247238896766914567?s=20)

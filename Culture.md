@@ -61,3 +61,5 @@
 [A thread on Black Hair for non-Black artists](https://twitter.com/Iron_Spike/status/1030981843208818688?s=09)
 
 [The Photographer Fighting Visual Clichés of Africa](https://www.theatlantic.com/magazine/archive/2019/06/aida-muluneh-the-world-is-9/588061/)
+
+[Twitter thread on Djinn & Egypt](https://twitter.com/aaolomi/status/1344355864233304069)

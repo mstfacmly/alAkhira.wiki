@@ -34,4 +34,4 @@
 
 [Siphonophore (twitter thread)](https://twitter.com/RebeccaRHelm/status/1247238896766914567?s=20)
 
-[Pitching to a publisher & budgeting]https://twitter.com/kkukshtel/status/1328469064092672000
+[Pitching to a publisher & budgeting](https://twitter.com/kkukshtel/status/1328469064092672000)

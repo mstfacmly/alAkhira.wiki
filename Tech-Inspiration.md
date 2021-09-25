@@ -95,3 +95,5 @@ Godot checkpoint systems
 [Designing AI for Games (part 1)](https://software.intel.com/en-us/articles/designing-artificial-intelligence-for-games-part-1)
 
 [7 Examples of game AI that every developer should study](https://www.gamasutra.com/view/news/269634/7_examples_of_game_AI_that_every_developer_should_study.php)
+
+[Normal Edge Decal Tutorial - Game Environment](https://www.artstation.com/artwork/l3wwa) - Artstation

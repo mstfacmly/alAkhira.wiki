@@ -97,3 +97,5 @@ Godot checkpoint systems
 [7 Examples of game AI that every developer should study](https://www.gamasutra.com/view/news/269634/7_examples_of_game_AI_that_every_developer_should_study.php)
 
 [Normal Edge Decal Tutorial - Game Environment](https://www.artstation.com/artwork/l3wwa) - Artstation
+
+[Smear Effect in Unity](https://mome36.github.io/2018/06/09/Smear-Effect-in-Unity/) - Mehdi Mounsif Blog

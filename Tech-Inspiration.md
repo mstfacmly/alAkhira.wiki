@@ -6,7 +6,7 @@
 
 [Godot Tutorial series](https://www.youtube.com/playlist?list=PLhqJJNjsQ7KF0o0ke_CA2QlqK8BxQNSFS)
 
-[Doing Thumbstick Dead Zones Right (joystick input)](http://www.gamasutra.com/blogs/JoshSutphin/20130416/190541/Doing_Thumbstick_Dead_Zones_Right.php)
+[Doing Thumbstick Dead Zones Right (joystick input)](https://joshsutphin.com/pages/doing-thumbstick-dead-zones-right.html) (previously from Gamasutra)
 
 [Journey's Sand shader](http://www.thatgamecompany.com/forum/viewtopic.php?p=11191#p11191)
 

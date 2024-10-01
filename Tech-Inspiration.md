@@ -1,3 +1,5 @@
+[Behavior Trees and how to implement them in Godot](https://thisisvini.com/behavior-trees)
+
 [Simulate Tearable Cloth and Ragdolls With Simple Verlet Integration](https://code.tutsplus.com/simulate-tearable-cloth-and-ragdolls-with-simple-verlet-integration--gamedev-519t)
 
 [(Godot 3.1) New method for Inputs](https://www.youtube.com/watch?v=tKd7rEfwpIo) - Important for update on version 3.1

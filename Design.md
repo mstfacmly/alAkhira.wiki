@@ -1,3 +1,5 @@
+[Sekiro-Inspired Movement Animations Made With Maya & Unreal Engine](https://80.lv/articles/sekiro-inspired-movement-animations-made-with-maya-unreal-engine/)
+
 [Game Accessibility Guidelines](http://gameaccessibilityguidelines.com/)
 
 [Level design for melee combat systems](http://gamasutra.com/blogs/BartVossen/20150324/239562/Level_design_for_melee_combat_systems.php)
